@@ -1,0 +1,140 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.skip {
+    position: absolute;
+    left: -9999px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+}
+.skip:focus {
+    position: static;
+    width: auto;
+    height: auto;
+}
+header {
+    padding: 0;
+    margin: 0;
+    position:relative;
+}
+nav {
+    background-color: #8bbbdf;
+    display: flex;
+    position: fixed;
+    width:100%
+}
+
+nav ul {
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 15px 20px;
+    display: block;
+}
+
+nav ul li a:hover {
+    background-color: #6fa3d2;
+}
+
+nav ul li a.active {
+    background-color: #5a8bbd;
+}
+
+header img {
+    width: 100%;
+    height: 300px;
+    border-style:solid;
+    border-width:1px;
+    border-color:#ccc;
+}
+
+header h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 40px;
+    z-index:100;
+    background-color: rgba(6, 38, 63, 0.5);
+    padding: 10px 20px;
+    border-radius:10px;
+}
+
+section {
+    max-width: 1000px;
+    margin: 0 auto 0 auto;
+}
+section h2 {
+    margin-top: 40px;
+    background: #8bbbdf;
+    color: white;
+    padding-left: 10px;
+}
+section p {
+    line-height: 1.6;
+    padding-left: 10px;
+}
+
+footer {
+    margin: 20px 0;
+    background-color: #8bbbdf;
+    text-align: center;
+    padding: 10px 0;
+    color: white;
+}
+
+.featured {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.featured-image {
+    width: 30%;
+    height: auto;
+    margin-top: 20px;
+    border-style: solid;
+    border-width: 10px;
+    border-color: #8cccfa;
+}
+
+.product-item {
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+    margin: 20px 0;
+    background-color: #a4c5f1;
+    padding: 10px;
+}
+
+.product-image {
+    width: 100%;
+    height: 400px;
+    margin-top: 20px;
+    border-style: solid;
+    border-color: white;
+    border-width: 2px;
+}
+
+.product-item div p {
+    padding: 10px;
+    color: white;
+}
+
+.product-item div h3 {
+    padding: 10px;
+    color: white;
+}
